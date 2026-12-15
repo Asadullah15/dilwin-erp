@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+*.log
+/uploads/
+/backups/
+next-env.d.ts
+*.tsbuildinfo
+legacy-v1/node_modules/
+legacy-v1/data/
